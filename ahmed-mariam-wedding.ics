@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ahmed and Mariam Wedding//Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ahmed-mariam-wedding-20260807@thekingdomvilla
+DTSTAMP:20260618T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:Ahmed & Mariam Wedding
+LOCATION:The Kingdom Villa, King Mariout
+DESCRIPTION:Wedding celebration of Ahmed and Mariam at The Kingdom Villa, King Mariout. Map: https://maps.app.goo.gl/F1JXmGPRgzWVf15D6?g_st=ic
+END:VEVENT
+END:VCALENDAR
